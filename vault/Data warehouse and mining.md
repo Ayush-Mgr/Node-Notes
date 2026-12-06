@@ -9,7 +9,7 @@ Extract Transform and Load (ETL) example :
 
 Warehouse storage structure example:
 - Star Schema and Snowflake Schema
-- 
+
 ```mermaid
 flowchart LR
     subgraph Input
