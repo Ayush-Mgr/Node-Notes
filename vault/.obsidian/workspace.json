@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data warehouse.md",
+                "file": "Data warehouse and mining.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Data warehouse"
+              "title": "Data warehouse and mining"
             }
           }
         ],
@@ -70,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "etl",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -216,7 +216,7 @@
   "lastOpenFiles": [
     "SEO/SEO PORTFOLIO.md",
     "DataScience/Programming/notes/NLTK (Natural Language Toolkit).md",
-    "Data warehouse.md",
+    "Data warehouse and mining.md",
     "DataScience/Programming/notes/5. SQL commands & data types.md",
     "Private/Random/bring traffic with  SEO.md",
     "Private/Random/1. MAze - script.md",
