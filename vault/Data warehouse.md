@@ -5,3 +5,29 @@ Extract Transform and Load (ETL) example :
 - Oracle Data Integrator (ODI)
 - Microsoft SSIS (sql Server Irrigation Services)
 
+```mermaid
+flowchart LR
+    subgraph Input
+        S1[(Source 1)]
+        S2[(Source 2)]
+        S3[(Source 3)]
+    end
+
+    subgraph DW_Box[Data Warehouse]
+        DW[(Various Tools & Softwares)]
+    end
+
+    subgraph Output
+        O1[(Reporting)]
+        O2[(Analysis)]
+        O3[(Mining)]
+    end
+
+    S1 -->|ETL| DW
+    S2 -->|ETL| DW
+    S3 -->|ETL| DW
+
+    DW --> O1
+    DW --> O2
+    DW --> O3
+```
