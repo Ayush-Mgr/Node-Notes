@@ -1,4 +1,4 @@
-Optimization : it is the process of finding the best alternative solution to a problem or work 
+Optimization : it is the process of finding the best alternative solution to a problem or work under given circumstances.
 
 in maths and stats  optimization means to :
 - maximize: to find the maximum value ( best way to get the highest profit, maximum efficiency) 
