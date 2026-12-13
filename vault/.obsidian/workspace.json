@@ -91,7 +91,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -132,7 +133,7 @@
               "state": {
                 "file": "intro Optimization Techniques.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": false
+                "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
               "title": "Outgoing links"
@@ -194,10 +195,54 @@
           }
         ],
         "currentTab": 5
+      },
+      {
+        "id": "5a39a3e088d518d1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d867c19e048ff253",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "intro Optimization Techniques.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.6991875651946629,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Local graph"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -213,9 +258,10 @@
   },
   "active": "8a7e77a8c0cc7c50",
   "lastOpenFiles": [
-    "DataScience/Programming/index/index.md",
     "DataScience/Machine_Learning/index/index.md",
     "intro Optimization Techniques.md",
+    "Untitled.md",
+    "DataScience/Programming/index/index.md",
     "DataScience/Programming/notes/14.2 panda Stats.md",
     "DataScience/Programming/notes/12. Data.md",
     "DataScience/Programming/notes/INTRO.md",
@@ -238,7 +284,6 @@
     "DataScience/Programming/notes/4. ER diagram.md",
     "DataScience/Programming/notes/primary key.md",
     "DataScience/Programming/notes/1. Tabels.md",
-    "DataScience/Programming/notes/2. Data base & DBMS..md",
     "Untitled.canvas",
     "CRM/Notes",
     "CRM/Index",
