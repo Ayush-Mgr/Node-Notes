@@ -1,3 +1,5 @@
+# Loops & tqdm
+
 - It is commonly use when you want to perform a loop and you _know how many times_
 
 - Basic for loop iterate till given range
@@ -21,7 +23,7 @@ for x in name
 ```
 
 # Tqdm
-```pyhon
+```python
 x = np.ones((10,1))
 
 for s in tqdm(x,desc='loading'):

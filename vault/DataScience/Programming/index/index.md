@@ -1,23 +1,64 @@
 # Programming
 
 ## Python 
+
+### Python Basics
+- [[2. keywords and identifiers]]
+- [[3. Variables & Data Types]]
+- [[4. Operators and expression]]
+- [[5.Inputl & Output|5. Input & Output]]
+- [[6. Debugging]]
+- [[7. Functions]]
+- [[8. if.....else Statements]]
+- [[9. LOOPS]]
 - [[LOOPS & tqdm]]
-- [[lambda]]
+- [[10. list]]
 - [[lists]]
+- [[11. Dictionaries]]
+- [[12. Data]]
 - [[string]]
+- [[lambda]]
+- [[Decorators]]
 - [[oops]]
-- [[super]]
 - [[parent & child]]
+- [[super]]
 - [[with()]]
 - [[print()]]
 - [[abs()]]
-- [[Decorators]]
+- [[Reading file]]
+- [[Random]]
+- [[private enviroment|Virtual Environments (venv)]]
 
 ### Data Science Libraries (NumPy, Pandas, Matplotlib)
 - [[NumPy]]
+- [[13.1 NUMPY ARREY|13.1 NumPy Array]]
+- [[13.2 Indexing  and Slicing]]
+- [[13.3 Operations on Arrays]]
+- [[13.4 Concatenating Arrays]]
+- [[13.5 Reshaping]]
+- [[13.6 Splitting]]
+- [[13.7 Statistical Operations]]
+- [[13.8 Loading Arrays]]
+- [[13.9 Save as]]
 - [[pandas]]
+- [[14.1 Panda]]
+- [[14.2 panda Stats]]
+- [[14.3 Sorting a DataFrame]]
+- [[14.4 Index]]
+- [[14.5 DataFrame Operations]]
+- [[14.6 Handling Missing Values]]
+- [[14.7 sql panda]]
 - [[matplotlib]]
--  [[gspread]]
+- [[15. Matplotlib]]
+- [[15.1 The Pandas Plot]]
+- [[Data Visualization]]
+- [[OpenCV]]
+- [[gspread]]
+
+### Python Scripts & Automation
+- [[Seo Report Automation]]
+- [[long and short yt bot]]
+- [[Untitled|Blender OSMnx Road Map]]
 ---
 ## SQL 
 ### Fundamentals & Schema Design
@@ -50,9 +91,6 @@
 - [[installation]]
 - [[14.7 sql panda]]
 
-## SEO Automation (Python)
-- [[Seo Report Automation]]
-
 ---
 ## Machine Learning Concepts (In Programming)
 - [[0 AI ML SYLLABUSS]]
@@ -70,13 +108,8 @@
 
 ## Miscellaneous
 - [[mac bash]]
-- [[private enviroment]]
-- [[Reading file]]
-- [[OpenCV]]
-- [[Random]]
 - [[HTML]]
 - [[bad apple]]
-- [[long and short yt bot]]
 - [[mage]]
 - [[theory of attributes]]
 - [[cumulative frequency]]
@@ -90,7 +123,6 @@
 - [[A path finder]]
 - [[Alter]]
 - [[Breath First Search]]
-- [[Data Visualization]]
 - [[Operating System OS]]
 - [[Priority Queue (Priority In, Priority Out)]]
 - [[Queue (FIFO - First In, First Out)]]

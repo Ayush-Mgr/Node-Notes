@@ -1,3 +1,5 @@
+# Virtual Environments (venv)
+
 In Python, a **private environment** typically means a **virtual environment** that isolates dependencies for a specific project. This prevents conflicts between package versions used in different projects.
 
 ### To create one:
@@ -36,4 +38,4 @@ deactivate
 Tags: #programming #tools
 
 
-#Miscellaneous
+#Python_Basics

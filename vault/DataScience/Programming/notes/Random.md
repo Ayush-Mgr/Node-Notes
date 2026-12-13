@@ -9,7 +9,7 @@ Lets you generate random variable
 		- `s` :  the steps  it is optional and defines the no of steps or no of var to skip eg, $1,2,3,4,5,6,7,8,9,10$ skipping 2 steps     $1, 3, 5, 7, 9$
 	- 
 	- 
-### **`random.choices()` 
+### **`random.choices()`**
 
 **Definition:**  
 `random.choices()` is a function in Python’s **`random`** module used to randomly select **multiple elements** from a sequence (like a list, tuple, or string) — **with replacement**.
@@ -78,7 +78,7 @@ Output (example):
 |`random.choices()`|List of items|Yes|Yes|
 
 ---
-Tags: #web-dev
+Tags: #programming #tools
 
 
-#Miscellaneous
+#Python_Basics

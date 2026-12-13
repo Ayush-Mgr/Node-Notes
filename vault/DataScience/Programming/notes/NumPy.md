@@ -1,5 +1,7 @@
-[source📽️](https://www.youtube.com/watch?v=QUT1VHiLmmI&t=18s))
-# Array
+# NumPy
+
+[source📽️](https://www.youtube.com/watch?v=QUT1VHiLmmI&t=18s)
+## Array
 
 #### Array funs
 1. `a.ndim`: Returns the number of dimensions of array `a` (e.g., for 2D arrays, it returns 2).

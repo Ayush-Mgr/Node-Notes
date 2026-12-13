@@ -151,7 +151,7 @@ Finally, there are a few built-in **functions** (not methods) that are essenti
 - **`repr(s)`**: Returns a printable representation of the string, often showing quotes and escape characters.
 
 ---
-Tags: #data-engineering #sql
+Tags: #programming #tools
 
 
 #Python_Basics

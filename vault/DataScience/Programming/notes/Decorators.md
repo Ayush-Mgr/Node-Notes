@@ -228,3 +228,9 @@ The decorator receives the **original function** and returns a **wrapper func
 ```
 
 **Decorator = a function that takes a function, wraps it with additional behavior, and returns the wrapper.**
+
+---
+Tags: #programming #tools
+
+
+#Python_Basics

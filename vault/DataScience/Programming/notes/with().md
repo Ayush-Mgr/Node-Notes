@@ -1,4 +1,5 @@
-       
+# The with() Statement (Context Managers)
+
 The `with` statement is used to simplify **resource management** (like files, database connections, locks). It automatically takes care of setup and cleanup.
 
 

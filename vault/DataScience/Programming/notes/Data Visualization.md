@@ -51,8 +51,11 @@ most commonly used library for data visualization is [[matplotlib]] and seaborn
 	    - `sns.histplot(original_data, ax=ax[0])` plots the original data on the left subplot.
 	    - `sns.histplot(scaled_data, ax=ax[1])` plots the scaled data on the right subplot.
 		-  `ax[0].set_title("Original Data")`
-		- `ax[1].set_title("Scaled data")
+		- `ax[1].set_title("Scaled data")`
 
 
 ---
 Tags: #programming #tools
+
+
+#Data_Science_Libraries_NumPy_Pandas_Matplotlib

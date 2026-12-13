@@ -1,4 +1,6 @@
- the python does not understand .JPG, .MP3 and .MP4 formats so open cv helps to convert it into Numpy array which python understands.
+# OpenCV (cv2)
+
+the python does not understand .JPG, .MP3 and .MP4 formats so open cv helps to convert it into Numpy array which python understands.
  
 **it allows the Python to process data on visualization stuff like images,videos .** 
 
@@ -51,4 +53,4 @@ Say your image is `3×4`
 Tags: #programming #tools
 
 
-#Miscellaneous
+#Data_Science_Libraries_NumPy_Pandas_Matplotlib

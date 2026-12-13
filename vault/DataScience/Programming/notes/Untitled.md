@@ -1,3 +1,6 @@
+# Blender OSMnx Road Map Script
+
+```python
 import sys
 import os
 
@@ -184,9 +187,10 @@ if __name__ == "__main__":
     # You can change the location here
     # target_size=200 ensures the map fits within a 200x200 area in Blender
     create_road_map(location="New York, USA", dist=500, target_size=20)
+```
 
 ---
 Tags: #programming #tools
 
 
-#Miscellaneous
+#Python_Scripts_and_Automation

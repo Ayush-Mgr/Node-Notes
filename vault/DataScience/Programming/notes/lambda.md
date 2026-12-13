@@ -1,3 +1,5 @@
+# Lambda Functions
+
 ## What is a Lambda Function?
 
 A **lambda function** in Python is a small anonymous function defined using the `lambda` keyword. It can take any number of arguments but can only have one expression.
