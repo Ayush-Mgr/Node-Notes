@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Programming/notes/5. SQL commands & data types.md",
+                "file": "DataScience/Maths/notes/1.Calculus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "5. SQL commands & data types"
-            }
-          },
-          {
-            "id": "8a7e77a8c0cc7c50",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DataScience/Maths/notes/Derivatives.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Derivatives"
+              "title": "1.Calculus"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -255,11 +240,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8a7e77a8c0cc7c50",
+  "active": "ada89fcd47856490",
   "lastOpenFiles": [
     "DataScience/Maths/index/index.md",
-    "DataScience/Maths/notes/Derivatives.md",
     "DataScience/Maths/notes/0. calculus Vs precalculus.md",
+    "DataScience/Programming/notes/5. SQL commands & data types.md",
+    "DataScience/Stats/index/index.md",
+    "DataScience/Maths/notes/Derivatives.md",
     "intro Optimization Techniques.md",
     "DataScience/Programming/notes/Counter.md",
     "DataScience/Programming/Web_Dev/px,percent,rem.md",
@@ -272,7 +259,6 @@
     "DataScience/Programming/notes/14.2 panda Stats.md",
     "DataScience/Programming/notes/12. Data.md",
     "DataScience/Programming/notes/INTRO.md",
-    "DataScience/Programming/notes/5. SQL commands & data types.md",
     "Data warehouse and mining.md",
     "SEO/SEO PORTFOLIO.md",
     "DataScience/Programming/notes/NLTK (Natural Language Toolkit).md",
@@ -282,7 +268,6 @@
     "Private/Random/SEO_Video_Production_Blueprint_Obsidian.md",
     "DataScience/Programming/notes/Alter.md",
     "DataScience/Programming/notes/3. Table.md",
-    "DataScience/Programming/notes/0.1 Creating a DATABASE process.md",
     "Untitled.canvas",
     "CRM/Notes",
     "CRM/Index",
