@@ -1,3 +1,5 @@
+# Geometric Representation of a Linear Equation
+
 ### **Geometric Interpretation of a Linear Equation**  
 
 1. **Understanding Variables and Geometry**  
@@ -29,4 +31,4 @@
 Tags: #math #statistics
 
 
-#Math_and_Stats
+#Equations_and_Systems

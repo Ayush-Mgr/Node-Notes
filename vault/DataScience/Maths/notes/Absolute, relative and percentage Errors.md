@@ -1,3 +1,5 @@
+# Absolute, Relative and Percentage Errors
+
 # Absolute Errors
  - it is the difference in true value and measured value
  $$ \text{Absolute value} =|\text{true value} - \text{measured value}|$$

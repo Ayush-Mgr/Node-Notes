@@ -1,3 +1,5 @@
+# System of Linear Equations
+
 ### **System of Linear Equations: Explanation**  
 
 A **system of linear equations** is a set of two or more linear equations that involve the same variables. The goal is to find values for the variables that satisfy all equations **simultaneously**.
@@ -333,4 +335,4 @@ $$
 Tags: #math #statistics
 
 
-#Uncategorized
+#Equations_and_Systems

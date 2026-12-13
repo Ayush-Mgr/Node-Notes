@@ -1,3 +1,5 @@
+# The General Solution
+
 the general solution consist of 
 - _**[[the general solution#^4d088e|particular solution]] $Ax_n = b$**_ :  a particular solution is a solution that has particular $x_1,...,x_n$ value because it has a constant result which is $b$ ($Ax_n = b$)
 

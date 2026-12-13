@@ -1,3 +1,5 @@
+# Counter (collections.Counter)
+
 `from collections import Counter`
 
 c = Counter([0, 1, 1, 1, 0, 1])  # output:  { 0 : 2 , 1 : 4  }
@@ -12,4 +14,4 @@ print(c.most_common(1))  # Output: [(1, 4)]
 Tags: #programming #tools
 
 
-#Computer_Science_and_Programming
+#Python_Basics

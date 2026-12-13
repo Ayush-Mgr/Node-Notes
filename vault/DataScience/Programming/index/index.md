@@ -15,6 +15,7 @@
 - [[10. list]]
 - [[lists]]
 - [[11. Dictionaries]]
+- [[Counter]]
 - [[12. Data]]
 - [[string]]
 - [[lambda]]
@@ -58,6 +59,7 @@
 ### Python Scripts & Automation
 - [[Seo Report Automation]]
 - [[long and short yt bot]]
+- [[mage|Maze Generator (DFS + Matplotlib)]]
 - [[Untitled|Blender OSMnx Road Map]]
 ---
 ## SQL 
@@ -110,7 +112,6 @@
 - [[mac bash]]
 - [[HTML]]
 - [[bad apple]]
-- [[mage]]
 - [[theory of attributes]]
 - [[cumulative frequency]]
 - [[discrete to continuous]]

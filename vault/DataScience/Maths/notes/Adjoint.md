@@ -1,3 +1,5 @@
+# Adjoint (Adjugate) of a Matrix
+
 ## 🔁 1. What Is This Sign Pattern For?
 When we calculate the **adjoint** of a matrix, we need to compute a **cofactor matrix**, and each cofactor includes a **sign**.
 

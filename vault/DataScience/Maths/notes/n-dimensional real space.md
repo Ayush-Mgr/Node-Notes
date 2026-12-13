@@ -1,4 +1,4 @@
-# **Introduction to Vector Spaces and$\mathbb{R}^n$**  
+# Introduction to Vector Spaces and ℝⁿ
 
 We've talked about vectors and matrices before, as well as mathematical operations like **addition** and **scalar multiplication**. Now, we want to generalize these operations to define a **vector space**, also called a **linear space**.  
 

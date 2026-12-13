@@ -1,5 +1,6 @@
+# Linear Equation (n Variables)
 
- [[Equation]] 
+[[Equation]] 
 ### **Understanding a Linear Equation in $n$ Variables**
 
 A **linear equation** in $n$ variables $x_1, x_2, x_3, ..., x_n$ has the general form: (every linear equations have this form ) 
@@ -50,4 +51,4 @@ $$
 Tags: #math #statistics
 
 
-#Math_and_Stats
+#Equations_and_Systems

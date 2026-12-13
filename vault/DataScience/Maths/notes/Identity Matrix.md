@@ -2,7 +2,7 @@ Here's a well-formatted note on the **Identity Matrix**:
 
 ---
 
-# **Identity Matrix**  
+# Identity Matrix
 
 ## **Definition**  
 An **identity matrix** is a square matrix in which all the main diagonal elements are **1**, and all other elements are **0**. It is denoted by **Iₙ**, where **n** represents the matrix's size.  

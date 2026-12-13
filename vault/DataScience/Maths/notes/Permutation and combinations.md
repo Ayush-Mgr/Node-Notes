@@ -41,7 +41,7 @@
 - **Factorial 0:** Remember that 0!=1.
 
 ---
-Tags: #programming #tools
+Tags: #math #statistics
 
 
-#Algorithms_and_Data_Structures
+#Discrete_Math_Sets_and_Counting

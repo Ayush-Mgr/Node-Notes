@@ -1,3 +1,5 @@
+# Transpose of Matrix & Symmetric Matrix
+
 ### **Matrix Transpose**  
 
 The **transpose** of a matrix is obtained by **flipping it over its diagonal**, meaning **rows become columns, and columns become rows**.  

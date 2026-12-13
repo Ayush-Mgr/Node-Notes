@@ -15,7 +15,7 @@
 	
 
 ---
-Tags: #programming #tools
+Tags: #math #statistics
 
 
-#Algorithms_and_Data_Structures
+#Numerical_Fundamentals_and_Data_Math

@@ -1,5 +1,7 @@
-# code
-```
+# Maze Generator (DFS & Matplotlib)
+
+## Code
+```python
 import matplotlib.pyplot as plt
 
 plt.figure(figsize=(5,5))
@@ -123,4 +125,4 @@ plt.show()
 Tags: #cs #dsa
 
 
-#Miscellaneous
+#Python_Scripts_and_Automation

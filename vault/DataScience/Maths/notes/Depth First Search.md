@@ -1,3 +1,4 @@
+# Depth First Search
 
 # 4. **Depth-Limited Search (DLS):**
 - **Strategy**: Performs DFS up to a fixed depth limit and does not explore nodes beyond that limit.

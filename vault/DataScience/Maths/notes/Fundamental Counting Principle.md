@@ -40,7 +40,7 @@ So, the principle combines all these possibilities into $2 \times 2 \times 2$.
 
 
 ---
-Tags: #content-creation
+Tags: #math #statistics
 
 
 #Math_and_Stats

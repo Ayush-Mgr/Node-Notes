@@ -2,7 +2,7 @@
 annotation-target: 0 assets/mml-book.pdf
 ---
 
-# BOOK
+# Mathematics for ML Book
 [Mathematics for ML](https://play.google.com/books?authuser=2)
 ![[mml-book.pdf]]
 

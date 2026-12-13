@@ -1,4 +1,4 @@
-# **Determinant (Det) of a Matrix**  
+# Determinant (Det) of a Matrix
 [yt](https://www.youtube.com/watch?v=CcbyMH3Noow)
 The **determinant** of a square matrix is a single number that summarizes important properties of the matrix, such as whether it is invertible. It is denoted as **det(A)** or **|A|**.  
 

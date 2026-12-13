@@ -32,7 +32,7 @@
 - Result: CNNs achieve >99% accuracy on MNIST.
 
 ---
-Tags: #programming #tools
+Tags: #math #statistics
 
 
 #Machine_Learning_and_AI_Math

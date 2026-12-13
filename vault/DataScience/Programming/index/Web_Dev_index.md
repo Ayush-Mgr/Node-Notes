@@ -15,4 +15,3 @@
 
 ## Uncategorized
 - [[Embrace boredom]]
-- [[system of linear equations]]
