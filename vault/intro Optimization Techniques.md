@@ -4,7 +4,7 @@ in maths and stats  optimization means to :
 - maximize: to find the maximum value ( best way to get the highest profit, maximum efficiency) 
 - minimize: to find the minimum value (best way to get the cheapest costs, losses )
 
-loss in machine learning term is the measure of erros (how wrong the predictions are)
+**loss** in machine learning term is the measure of erros (how wrong the predictions are)
 
 optimisation techniques used by Engineering 
 
@@ -13,3 +13,4 @@ optimisation techniques used by Engineering
 - 📱 **Software Engineering:** A GPS app minimizing travel time or distance.
     
 - 💻 **Data Science:** Minimizing error in neural networks, or running algorithms in the "Mining" stage of your Data Warehouse (which I see you have mapped out perfectly in your Obsidian notes!).
+- **ML** : minimizing SSE, loss 
