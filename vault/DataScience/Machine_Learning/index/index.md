@@ -46,6 +46,8 @@
 - [[web Lofi]]
 - [[theoretical model]]
 
+## Optimization Techniques 
+- [[intro Optimization Techniques]]
 ## New / Uncategorized
 - [[Adam optimizer]]
 - [[BACk Propagation]]
