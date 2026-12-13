@@ -1,4 +1,6 @@
-# Seo 
+# AI SaaS & Micro-SaaS Product Notes
+
+## SEO & Engineering as Marketing
 https://www.youtube.com/watch?v=Adl5_lJfkEE
 The speaker, Bhanu, uses a strategy known as 'engineering as marketing.' He builds dozens of small, simple free tools—like PDF-to-markdown converters or chatbot name generators—that are hosted on his website (5:39 - 6:05). These tools serve two main purposes:
 
@@ -626,5 +628,8 @@ Mitigation:
 ### 11. Summary
 
 A focused, practical tool solving a **real seller pain (manual listing creation)** with a **clear monetization path** and **low-cost MVP feasibility**.
+
+---
+Tags: #ai #saas
 
 #Specific_Projects_and_Other

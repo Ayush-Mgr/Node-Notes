@@ -28,6 +28,6 @@ So, at your current location, the hill is much steeper in the `y` direction (a
 > **In short: A gradient tells you how much the final output (`z`) will change if you make a tiny "nudge" to one of your inputs (`x` or `y`).**
 
 ---
-
+Tags: #deep-learning #neural-networks
 
 #Neural_Networks_and_Deep_Learning

@@ -24,7 +24,7 @@
 6. **Frequency of the class after the modal class (f₂)** = 7.
 
 ---
-Tags: #programming #tools
+Tags: #math #statistics
 
 
-#Miscellaneous
+#Descriptive_Statistics

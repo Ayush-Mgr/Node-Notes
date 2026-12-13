@@ -222,7 +222,7 @@ This is often a 5-mark question.
 
 
 ---
-Tags: #cs #dsa
+Tags: #machine-learning #statistics
 
 
 #Algorithms_and_Data_Structures

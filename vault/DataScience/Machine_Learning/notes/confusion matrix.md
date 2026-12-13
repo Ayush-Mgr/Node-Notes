@@ -1,3 +1,5 @@
+# Confusion Matrix
+
 import pypandoc
 
 # Markdown explanation with table
@@ -37,7 +39,7 @@ It compares the actual target values with the predictions made by the model.
 ---
 
 ---
-Tags: #math #statistics
+Tags: #machine-learning #statistics
 
 
 #Models_and_Techniques

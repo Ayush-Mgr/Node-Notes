@@ -33,7 +33,7 @@ Forward selection starts with no predictors in the model and adds them one by on
     
 
 ---
-Tags: #math #statistics
+Tags: #machine-learning #statistics
 
 
 #Models_and_Techniques

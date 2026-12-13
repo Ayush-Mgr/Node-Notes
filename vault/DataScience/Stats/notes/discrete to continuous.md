@@ -22,7 +22,7 @@
 | 29.5 - 40.5                 | 7             |
 
 ---
-Tags: #programming #tools
+Tags: #math #statistics
 
 
-#Miscellaneous
+#Descriptive_Statistics

@@ -9,7 +9,7 @@ Your key points are spot on! Here's a more concise recap to make it easier to re
 This makes theoretical models essential tools for analyzing and predicting outcomes in a structured, logical way!
 
 ---
-Tags: #math #statistics
+Tags: #machine-learning #statistics
 
 
 #Specific_Projects_and_Other

@@ -1,6 +1,8 @@
+# Mean Deviation
+
 - the average of the absolute differences between each data point and a central value ([[Mean]] or [[Median]]).
 - when $\text{Mean Deviation} = \frac{\sum fi \left| x_i - median \right|}{n}$ ,it has minimum value when deviation is taken from *median*
-# Grouped
+## Grouped
 
 - *[[0. MEASURES OF DISPERSION#^dd62a0|Absolute Measure]]*
 	- formula : $$\text{Mean Deviation} = \frac{\sum fi \left| x_i - \bar{x} \right|}{n} 

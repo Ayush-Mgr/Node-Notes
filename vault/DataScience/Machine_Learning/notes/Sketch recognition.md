@@ -15,7 +15,7 @@ the coding
 
 
 ---
-Tags: #programming #tools
+Tags: #deep-learning #machine-learning
 
 
 #Machine_Learning_and_AI

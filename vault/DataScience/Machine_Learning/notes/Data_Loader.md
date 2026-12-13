@@ -1,3 +1,5 @@
+# PyTorch DataLoader
+
 
 ### 🔹 What a `DataLoader` actually does
 
@@ -43,7 +45,7 @@ for images, labels in train_loader:
 ---
 
 ---
-Tags: #programming #tools
+Tags: #deep-learning #pytorch
 
 
 #PyTorch_and_Implementation

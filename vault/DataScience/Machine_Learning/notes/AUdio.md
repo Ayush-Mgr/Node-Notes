@@ -28,7 +28,7 @@ https://www.switchlabs.dev/markdown-to-richtext
 ![[Pasted image 20251007165525.png]]
 
 ---
-Tags: #content-creation
+Tags: #ai #audio-tts
 
 
 #Specific_Projects_and_Other

@@ -103,7 +103,7 @@ MM --> P[Final Prediction]
 
 
 ---
-Tags: #math #statistics
+Tags: #machine-learning #statistics
 
 
 #Models_and_Techniques

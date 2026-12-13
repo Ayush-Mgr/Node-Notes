@@ -37,7 +37,7 @@ Population proportions are used when you want to:
 ---
 
 ---
-Tags: #personal #philosophy
+Tags: #math #statistics
 
 
 #Hypothesis_Testing_and_PValues

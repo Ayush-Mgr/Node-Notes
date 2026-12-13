@@ -1,3 +1,5 @@
+# Binary Decision Trees
+
 It is a classification and regression model, which will predict the outcome based on the certain set of features
 ## EXAMPLE
 
@@ -42,7 +44,7 @@ graph TD
 
 ---
 
-# Features of decisions trees
+## Features of decisions trees
 ## 🌱 Root Node
 - The **topmost node** in a decision tree.
 - Represents the **first decision point**.
@@ -105,7 +107,7 @@ C --> G[Right Leaf]
 ```
 
 
-# Purity & Impurity
+## Purity & Impurity
 ### 🌱 What is Impurity?
 
 **Impurity** means **how mixed the data is** at a point in the tree.
@@ -168,7 +170,7 @@ Both values go from:
 
 ---
 
-# Building binary decision  
+## Building binary decision
 ## 🌳 Step-by-Step: How a Decision Tree Uses Impurity
 
 ### 🧠 Goal:
@@ -264,7 +266,7 @@ graph TD
 ```
 
 
-# Workings 
+## Workings
 
 Code: [Here](https://colab.research.google.com/drive/1k5G4WiwlForc4jXtLkLGJpWbXnJMv_MB?authuser=2#scrollTo=54cFX62PPZO6)
 
@@ -397,7 +399,7 @@ def _tranverse_tree(self, x, node):
 Would you like a small diagram of how this tree looks in memory after training on a few points?
 
 ---
-Tags: #cs #dsa
+Tags: #machine-learning #statistics
 
 
 #Algorithms_and_Data_Structures

@@ -56,7 +56,7 @@ If you're ever asked to do this manually or semi-manually:
 ---
 
 ---
-Tags: #math #statistics
+Tags: #machine-learning #statistics
 
 
 #Models_and_Techniques

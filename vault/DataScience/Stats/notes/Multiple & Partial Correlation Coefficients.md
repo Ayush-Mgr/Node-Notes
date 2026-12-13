@@ -120,7 +120,7 @@ $$
 ---
 
 ---
-Tags: #data-engineering #sql
+Tags: #math #statistics
 
 
 #Regression_and_Correlation

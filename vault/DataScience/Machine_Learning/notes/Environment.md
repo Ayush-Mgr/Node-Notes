@@ -20,7 +20,7 @@ A **dynamic environment** changes over time, even as the agent is deciding or ac
 - In a **dynamic environment**, the agent must adapt to changes, often requiring real-time updates and responses.
 
 ---
-Tags: #web-dev
+Tags: #ai #ai-foundations
 
 
 #Concepts_and_Fundamentals

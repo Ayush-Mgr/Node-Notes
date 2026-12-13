@@ -17,7 +17,7 @@ This computes the weighted sum of function \( f \) shifted and scaled by \( g \)
 
 
 ---
-Tags: #deep-learning #neural-networks
+Tags: #math #statistics
 
 
 #Other_Data_Operations

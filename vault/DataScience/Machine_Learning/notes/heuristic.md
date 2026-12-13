@@ -6,7 +6,7 @@
 
 1. **Admissible Heuristic**:
     
-    - Always underestimates or exactly estimates the cost to reach the goal, ensuring optimal solutions in algorithms like [[A* algorithm]].
+    - Always underestimates or exactly estimates the cost to reach the goal, ensuring optimal solutions in algorithms like [[A algorithm|A* algorithm]].
     - Example: Straight-line distance in pathfinding.
 2. **Non-Admissible Heuristic**:
     

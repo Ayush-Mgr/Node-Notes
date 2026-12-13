@@ -127,12 +127,8 @@
 
 ---
 ## Miscellaneous
-- [[theory of attributes]]
-- [[cumulative frequency]]
-- [[discrete to continuous]]
-- [[DataScience/Programming/notes/INTRO|Big Data (Intro)]]
 - [[bad apple]]
-- [[pixel arts]]
-- [[something resonates]]
+- [[DataScience/Programming/notes/pixel arts|pixel arts]]
+- [[DataScience/Programming/notes/something resonates|something resonates]]
 - [[un_1]]
 - [[Untitled 1_3]]

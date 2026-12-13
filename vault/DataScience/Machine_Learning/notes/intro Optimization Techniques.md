@@ -1,3 +1,5 @@
+# Intro to Optimization Techniques
+
 Optimization : it is the process of finding the best alternative solution to a problem or work under given circumstances.
 
 in maths and stats  optimization means to :
@@ -14,3 +16,8 @@ optimisation techniques used by Engineering
     
 - 💻 **Data Science:** Minimizing error in neural networks, or running algorithms in the "Mining" stage of your Data Warehouse (which I see you have mapped out perfectly in your Obsidian notes!).
 - **ML** : minimizing SSE, loss 
+
+---
+Tags: #machine-learning #optimization
+
+#Optimization_Techniques

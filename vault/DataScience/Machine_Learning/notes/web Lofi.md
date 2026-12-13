@@ -9,13 +9,13 @@ An AI which lets you do choose your own instruments and the type of song like th
 
  - optional {a random changing quote in the middle of web if we click a chat Bot GPT options}
 	 -  simplicity is the key and don't know it's a good idea or a bad idea but if I want to add a chat board in this café cause it might be easy for someone doing the work and I think oh shit what is this? They could just go in chat board and ask or they become or someone is learning and they would just use the chat board along with an ambient place which café provide,
-- [[0 Project Lofi.canvas|Untitled]]
+- *(Missing Canvas: 0 Project Lofi.canvas)*
 
 
 - an app varient , that allows to alter home screen becomes the theme bg and play paw controll ready to go at hme screen. minimilist , no clutter , a kind of seperate launcher for focus mod
 
 ---
-Tags: #personal #philosophy
+Tags: #ai #project-idea
 
 
 #Specific_Projects_and_Other

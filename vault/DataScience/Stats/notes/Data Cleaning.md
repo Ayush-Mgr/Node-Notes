@@ -1,4 +1,6 @@
-# missing values
+# Data Cleaning
+
+## Missing Values
 - `missing_values_count = data.isnull().sum()` get the number of missing data points per column
 	- `data` data frame
 	- `.isnull()` checks is there is null or not in data frame
@@ -16,7 +18,7 @@
 		- `data.fillna(method='bfill', axis=0).fillna(0)` 
 		- `.fillna(method='bfill', axis=0)` Fills `NaN` from back column
 		- `.fillna(0)`  fill remaining(one without  columns with data nearby ) `Nan` to `0`
-# scaling and Normalization 
+## Scaling and Normalization
 
 - **Scaling**: means that you're transforming your data so that it fits within a specific scale, like 0-100 or 0-1 ( range )
 	- `from mlxtend.preprocessing import minmax_scaling`
@@ -41,7 +43,7 @@
 
 
 ---
-Tags: #web-dev
+Tags: #math #statistics
 
 
 #Other_Data_Operations

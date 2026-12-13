@@ -95,7 +95,7 @@ After accounting for time management, the direct effect of physical activity on 
 Let me know if you'd like any refinements! 🚀
 
 ---
-Tags: #data-engineering #sql
+Tags: #math #statistics
 
 
 #Regression_and_Correlation

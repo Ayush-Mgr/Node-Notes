@@ -1,7 +1,7 @@
 [adv](https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296349)
 
 ---
-Tags: #math #statistics
+Tags: #ai #mcp
 
 
 #Models_and_Techniques

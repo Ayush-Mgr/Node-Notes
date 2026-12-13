@@ -22,7 +22,7 @@ flowchart LR
 ```
 
 ---
-Tags: #math #statistics
+Tags: #machine-learning #statistics
 
 
 #Models_and_Techniques

@@ -1,5 +1,6 @@
+# Model Context Protocol (MCP) Intro
 
- The **Model Context Protocol (MCP)** is an **open standard** that defines how AI models (like ChatGPT or Claude) can safely and consistently connect to external **tools, data sources, or applications**.
+The **Model Context Protocol (MCP)** is an **open standard** that defines how AI models (like ChatGPT or Claude) can safely and consistently connect to external **tools, data sources, or applications**.
 
 Basically it enables the AI to get information or the  _**context**_ outside of the prompt automatically
  
@@ -34,7 +35,7 @@ AI (like ChatGPT)  ←→  MCP Client  ←→  MCP Server  ←→  Data/API
 )
 
 ---
-Tags: #math #statistics
+Tags: #ai #mcp
 
 
 #Concepts_and_Fundamentals
