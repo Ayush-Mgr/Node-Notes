@@ -1,3 +1,5 @@
+# Block Elements
+
 ### Block Elements: The Foundation of Layout
 
 In HTML, elements are categorized based on how they occupy space on the page. **Block-level elements** (like `<div>`, `<header>`, and `<section>`) are the structural "bricks" used to build the layout of your site.

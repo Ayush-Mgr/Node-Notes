@@ -1,3 +1,5 @@
+# SQL WHERE Conditions
+
 Conditions of WHERE clause
 ```SQL
 -- Equality
@@ -48,4 +50,4 @@ WHERE is_deleted = 0
 Tags: #data-engineering #sql
 
 
-#Python_Basics
+#SQL_and_Databases

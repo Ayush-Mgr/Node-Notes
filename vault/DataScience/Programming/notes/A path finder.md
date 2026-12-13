@@ -1,3 +1,4 @@
+# A* Path Finder
 
 [yt](https://www.youtube.com/watch?v=-L-WgKMFuhE)
 - **Closed List** (Visited Nodes): This contains nodes that have already been visited (expanded). Once a node is placed in the closed list, it will not be processed again.

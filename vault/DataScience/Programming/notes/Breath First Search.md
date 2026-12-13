@@ -1,4 +1,4 @@
-# 1. **Breadth-First Search (BFS):**
+# Breadth-First Search (BFS)
 - **Strategy**: Explores all nodes at the current depth level before moving to the next depth level.
 - **Data Structure**: [[Queue (FIFO - First In, First Out)  ]].
 - **Features**:
@@ -72,4 +72,4 @@ Here’s how **BFS works**, step-by-step, using the provided diagram as an examp
 Tags: #cs #dsa
 
 
-#Machine_Learning_and_AI
+#Algorithms_and_Data_Structures

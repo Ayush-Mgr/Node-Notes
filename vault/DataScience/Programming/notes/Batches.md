@@ -1,3 +1,5 @@
+# PyTorch Batches
+
 It is the process of batching multiple data in a single tensor for efficient processing of multiple samples, 
 ```python
 

@@ -1,9 +1,11 @@
-[[programing-Lang/SQL/MySql/0. source|0. source]]
+# Python MySQL Connector (Setup & Queries)
+
+[[0. source_1_SQL|0. source]]
 
 `pip install mysql-connector-python`
 
 
-# conecting
+## Connecting
 ```Python
 import mysql.connector
 
@@ -46,7 +48,7 @@ here:
 #   QUEERING
 
 
-```Pyhon
+```python
 
 connection = serve_connect('localhost','root','09876543')
 
@@ -86,7 +88,7 @@ Here:
 
 In order to change the changes (alter, insert, drop, etc.) in data frame, we use **`commit()`** after each and every change
 
-```SQL
+```python
 connecion.commit()
 ```
 
@@ -96,7 +98,7 @@ To commit the changes done until now to  the database permanently
 
 If we did some mistake while making some changes , we could roll back to the last commit using rollback()
 
-```SQL
+```python
 connecion.rollback()
 ```
 
@@ -105,4 +107,4 @@ connecion.rollback()
 Tags: #data-engineering #sql
 
 
-#Miscellaneous
+#SQL_and_Databases

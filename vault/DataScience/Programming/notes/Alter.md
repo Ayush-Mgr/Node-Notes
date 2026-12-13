@@ -1,3 +1,5 @@
+# SQL ALTER TABLE
+
 In SQL, the **`ALTER` query** is used to modify an existing table structure — without dropping/recreating it.
 
 Here are the main uses:
@@ -62,3 +64,6 @@ Do you want me to make you a **side-by-side MySQL vs PostgreSQL cheat sheet** 
 
 ---
 Tags: #data-engineering #sql
+
+
+#SQL_and_Databases

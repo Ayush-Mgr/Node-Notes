@@ -1,3 +1,4 @@
+# PyTorch Tensors
 
 A **tensor in PyTorch** is a **generalized multi-dimensional array** (scalars → vectors → matrices → higher dimensions).  like Numpy.
 	With the capability of utilizing GPU 

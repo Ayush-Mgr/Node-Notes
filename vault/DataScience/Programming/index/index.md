@@ -60,7 +60,7 @@
 - [[Seo Report Automation]]
 - [[long and short yt bot]]
 - [[mage|Maze Generator (DFS + Matplotlib)]]
-- [[Untitled|Blender OSMnx Road Map]]
+- [[DataScience/Programming/notes/Untitled|Blender OSMnx Road Map]]
 ---
 ## SQL 
 ### Fundamentals & Schema Design
@@ -90,45 +90,49 @@
 - [[12. POSTGRE SQL]]
 
 ### Python & Database Integration
-- [[installation]]
+- [[installation|Python MySQL Connector]]
 - [[14.7 sql panda]]
 
 ---
 ## Machine Learning Concepts (In Programming)
 - [[0 AI ML SYLLABUSS]]
-- [[CNN]]
-- [[MLP]]
+- [[0 . summary|PyTorch Data Pipeline Summary]]
 - [[Tensor]]
 - [[autograd]]
+- [[Batches]]
 - [[torch.nn.LAyers]]
 - [[TorchVison]]
-- [[Batches]]
+- [[MLP]]
+- [[CNN]]
 - [[Hopfield Networks]]
+- [[0. Introduction to radial basis functions]]
 - [[NLTK (Natural Language Toolkit)]]
+- [[11. Phrase Structure Parsing And Dependency Parsing]]
+- [[12. Semantic Analysis in NLP]]
 
-
-
-## Miscellaneous
+---
+## Algorithms, Data Structures & Systems
+- [[Stack]]
+- [[Queue (FIFO - First In, First Out)]]
+- [[Priority Queue (Priority In, Priority Out)]]
+- [[Breath First Search]]
+- [[A algorithm]]
+- [[A path finder]]
+- [[Operating System OS]]
 - [[mac bash]]
-- [[HTML]]
-- [[bad apple]]
+
+---
+## Web Development
+- [[Web_Dev_index|Web Development Index]]
+
+---
+## Miscellaneous
 - [[theory of attributes]]
 - [[cumulative frequency]]
 - [[discrete to continuous]]
-- [[INTRO]]
-- [[Untitled 1_3]]
-
-
-## New / Uncategorized
-- [[A algorithm]]
-- [[A path finder]]
-- [[Alter]]
-- [[Breath First Search]]
-- [[Operating System OS]]
-- [[Priority Queue (Priority In, Priority Out)]]
-- [[Queue (FIFO - First In, First Out)]]
-- [[Stack]]
+- [[DataScience/Programming/notes/INTRO|Big Data (Intro)]]
+- [[bad apple]]
 - [[pixel arts]]
-- [[px,percent,rem]]
 - [[something resonates]]
 - [[un_1]]
+- [[Untitled 1_3]]
