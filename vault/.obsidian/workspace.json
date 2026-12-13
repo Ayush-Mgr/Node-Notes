@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/index/index.md",
+                "file": "intro Optimization Techniques.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "intro Optimization Techniques"
             }
           }
         ],
@@ -257,6 +257,12 @@
   },
   "active": "8a7e77a8c0cc7c50",
   "lastOpenFiles": [
+    "DataScience/Maths/index/index.md",
+    "DataScience/Programming/notes/Counter.md",
+    "DataScience/Programming/Web_Dev/px,percent,rem.md",
+    "DataScience/Maths/notes/system of linear equations.md",
+    "DataScience/Maths/notes/LINEAR EQUATION.md",
+    "DataScience/Maths/notes/Geometric representation of a linear equation.md",
     "intro Optimization Techniques.md",
     "DataScience/Machine_Learning/index/index.md",
     "Untitled.md",
@@ -277,12 +283,6 @@
     "DataScience/Programming/notes/0.1 Creating a DATABASE process.md",
     "SEO_Video_Production_Blueprint_Obsidian.md",
     "YouTube Motion Graphics  SEO Blueprint.md",
-    "DataScience/Programming/notes/installation.md",
-    "DataScience/Programming/notes/DELETE.md",
-    "DataScience/Programming/notes/conditions.md",
-    "DataScience/Programming/notes/4. ER diagram.md",
-    "DataScience/Programming/notes/primary key.md",
-    "DataScience/Programming/notes/1. Tabels.md",
     "Untitled.canvas",
     "CRM/Notes",
     "CRM/Index",
