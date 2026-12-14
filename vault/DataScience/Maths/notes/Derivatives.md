@@ -1,3 +1,4 @@
+it is How fast something is changing
 
 **derivative** in mathematics measures how a function changes as its input changes. It's a fundamental concept in calculus and describes the **rate of change** of a quantity.
 ### What Is a Derivative?
