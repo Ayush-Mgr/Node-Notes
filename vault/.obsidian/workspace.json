@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/1.Calculus.md",
+                "file": "Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.Calculus"
+              "title": "Untitled"
             }
           }
         ]
@@ -240,10 +240,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ced007a432b33e06",
+  "active": "ada89fcd47856490",
   "lastOpenFiles": [
-    "DataScience/Maths/notes/Derivatives.md",
     "DataScience/Maths/notes/1.Calculus.md",
+    "DataScience/Stats/notes/theory of attributes.md",
+    "DataScience/Stats/notes/discrete to continuous.md",
+    "DataScience/Stats/notes/cumulative frequency.md",
+    "DataScience/Stats/notes/Big Data Summary (5 Vs & Data Types).md",
+    "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
+    "DataScience/Machine_Learning/notes/1. Intro to NLP.md",
+    "DataScience/Maths/notes/Derivatives.md",
     "DataScience/Maths/notes/3 .  Limits.md",
     "DataScience/Maths/notes/integration.md",
     "DataScience/Maths/index/index.md",
@@ -262,12 +268,6 @@
     "DataScience/Programming/notes/14.2 panda Stats.md",
     "DataScience/Programming/notes/12. Data.md",
     "DataScience/Programming/notes/INTRO.md",
-    "Data warehouse and mining.md",
-    "SEO/SEO PORTFOLIO.md",
-    "DataScience/Programming/notes/NLTK (Natural Language Toolkit).md",
-    "Private/Random/bring traffic with  SEO.md",
-    "Private/Random/1. MAze - script.md",
-    "Private/Random/Script bring traffic with  SEO.md",
     "Untitled.canvas",
     "CRM/Notes",
     "CRM/Index",
