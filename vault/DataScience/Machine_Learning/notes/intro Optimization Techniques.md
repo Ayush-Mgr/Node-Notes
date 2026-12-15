@@ -3,12 +3,12 @@
 Optimization : it is the process of finding the best alternative solution to a problem or work under given circumstances.
 
 in maths and stats  optimization means to :
-- maximize: to find the maximum value ( best way to get the highest profit, maximum efficiency) 
-- minimize: to find the minimum value (best way to get the cheapest costs, losses )
+- maximize: to find the maximum value ( best way to get the highest profit, maximum efficiency), maximum $f(x)$
+- minimize: to find the minimum value (best way to get the cheapest costs, losses ),
 
-**loss** in machine learning term is the measure of erros (how wrong the predictions are)
+**loss** in machine learning term is the measure of erros (how wrong the predictions are),minimum $-f(x)$
 
-optimisation techniques used by Engineering 
+optimization techniques used by Engineering 
 
 - 🌉 **Civil Engineering:** Minimizing the cost of building a bridge while maximizing the weight it can hold.
     
