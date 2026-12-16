@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "optimization",
+                "query": "dera",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -76,7 +76,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -239,7 +240,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ada89fcd47856490",
+  "active": "74348123305635ac",
   "lastOpenFiles": [
     "Untitled.md",
     "Data warehouse and mining.md",
