@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Machine_Learning/index/index.md",
+                "file": "DataScience/Maths/notes/Derivatives.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "Derivatives"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "dera",
+                "query": "Derivative",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -191,7 +191,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "DataScience/Machine_Learning/index/index.md",
+                "file": "DataScience/Maths/notes/Derivatives.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -240,22 +240,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "74348123305635ac",
+  "active": "ada89fcd47856490",
   "lastOpenFiles": [
+    "DataScience/Maths/notes/1.Calculus.md",
+    "DataScience/Maths/notes/Derivatives.md",
+    "DataScience/Machine_Learning/index/index.md",
     "Untitled.md",
     "Data warehouse and mining.md",
     "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
-    "DataScience/Machine_Learning/index/index.md",
     "DataScience/Maths/index/index.md",
     "DataScience/Maths/notes/4.  Functions and Relations.md",
     "DataScience/Machine_Learning/index/licensed-image 2.jpeg",
-    "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Stats/notes/theory of attributes.md",
     "DataScience/Stats/notes/discrete to continuous.md",
     "DataScience/Stats/notes/cumulative frequency.md",
     "DataScience/Stats/notes/Big Data Summary (5 Vs & Data Types).md",
     "DataScience/Machine_Learning/notes/1. Intro to NLP.md",
-    "DataScience/Maths/notes/Derivatives.md",
     "DataScience/Maths/notes/3 .  Limits.md",
     "DataScience/Maths/notes/integration.md",
     "DataScience/Maths/notes/0. calculus Vs precalculus.md",
