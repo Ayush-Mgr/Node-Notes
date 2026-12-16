@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Derivative",
+                "query": "diffre",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -240,7 +240,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ada89fcd47856490",
+  "active": "74348123305635ac",
   "lastOpenFiles": [
     "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Maths/notes/Derivatives.md",
