@@ -1,1 +1,1 @@
-the resulting equation derived from orginal equation is 
+the Differentiation gives you equation derived from original equation ,which  will tell you the slop of the orginal equation at given point 
