@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/Derivatives.md",
+                "file": "Differentiation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Derivatives"
+              "title": "Differentiation"
             }
           }
         ]
@@ -191,7 +191,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "DataScience/Maths/notes/Derivatives.md",
+                "file": "Differentiation.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -226,7 +226,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -240,10 +241,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "74348123305635ac",
+  "active": "ada89fcd47856490",
   "lastOpenFiles": [
-    "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Maths/notes/Derivatives.md",
+    "Differentiation.md",
+    "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Machine_Learning/index/index.md",
     "Untitled.md",
     "Data warehouse and mining.md",
@@ -268,7 +270,6 @@
     "DataScience/Maths/notes/LINEAR EQUATION.md",
     "DataScience/Maths/notes/Geometric representation of a linear equation.md",
     "DataScience/Programming/index/index.md",
-    "DataScience/Programming/notes/14.2 panda Stats.md",
     "Untitled.canvas",
     "CRM/Notes",
     "CRM/Index",
