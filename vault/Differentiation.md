@@ -14,4 +14,4 @@ $$\frac{dy}{dx} = \frac{dy}{dt} \cdot \frac{dt}{dx}$$
 
 example of differentiation:
 
-![[Unknown.jpeg]]
+![[Unknown.jpeg|418]]
