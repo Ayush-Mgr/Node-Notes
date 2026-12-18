@@ -9,8 +9,15 @@ it is How fast something is changing and we find it using the process of [[Diffe
 
 For a simple function$f(x)=x^2$ :
 
-- Its derivative is $xf′(x)=2x$.
+- Its derivative is $xf′(x)=2x$, using the [[Differentiation]] .
 - This tells us that the slope of the curve at any point $x$ is $2x$.
+
+**The Derivative ($\frac{dy}{dx}$):** This is the tilt (slope) number of that dashed line. 
+
+* If $\frac{dy}{dx}$ is **positive** (e.g., $+8.64$), the tangent is tilted uphill ↗️.
+* If $\frac{dy}{dx}$ is **negative** (e.g., $-0.36$), the tangent is tilted downhill ↘️.
+* If $\frac{dy}{dx}$ is **zero** ($0$), the tangent is completely flat -->.
+
 
 ---
 Tags: #math #statistics
