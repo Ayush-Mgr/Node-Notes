@@ -16,7 +16,11 @@ For a simple function$f(x)=x^2$ :
 
 * If $\frac{dy}{dx}$ is **positive** (e.g., $+8.64$), the tangent is tilted uphill ↗️.
 * If $\frac{dy}{dx}$ is **negative** (e.g., $-0.36$), the tangent is tilted downhill ↘️.
-* If $\frac{dy}{dx}$ is **zero** ($0$), the tangent is completely flat -->.
+* If $\frac{dy}{dx}$ is **zero** ($0$), the tangent is completely flat -->.\
+
+
+
+after giving value to $x$ The number from $\frac{dy}{dx}\text{ or } xf′(x)=2x$ the value we will get  is **Rise over Run** of given $x$ value(how many units $y$ moves up/down for every $1$ step right)  it is **not** an angle in degrees. 
 
 
 ---

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Differentiation.md",
+                "file": "DataScience/Maths/notes/Derivatives.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Differentiation"
+              "title": "Derivatives"
             }
           }
         ]
@@ -191,7 +191,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Differentiation.md",
+                "file": "DataScience/Maths/notes/Derivatives.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -243,9 +243,9 @@
   },
   "active": "ada89fcd47856490",
   "lastOpenFiles": [
+    "Differentiation.md",
     "Unknown.jpeg",
     "DataScience/Maths/notes/Derivatives.md",
-    "Differentiation.md",
     "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Machine_Learning/index/index.md",
     "Untitled.md",
@@ -288,7 +288,6 @@
     "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/sample_data/grace_hopper.jpg",
     "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png",
     "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/images/zoom_to_rect_large.png",
-    "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/images/zoom_to_rect.svg",
-    "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/images/zoom_to_rect.png"
+    "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/images/zoom_to_rect.svg"
   ]
 }
