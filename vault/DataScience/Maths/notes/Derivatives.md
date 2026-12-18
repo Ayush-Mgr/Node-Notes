@@ -22,6 +22,7 @@ For a simple function$f(x)=x^2$ :
 
 after giving value to $x$ The number from $\frac{dy}{dx}\text{ or } xf′(x)=2x$ the value we will get  is **Rise over Run** of given $x$ value(how many units $y$ moves up/down for every $1$ step right)  it is **not** an angle in degrees. 
 
+![[chain_rule_derivative_plots.png]]
 
 ---
 Tags: #math #statistics
