@@ -1,0 +1,1 @@
+the resulting equation derived from orginal equation is 
