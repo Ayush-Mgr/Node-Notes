@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -283,10 +283,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "762e6464d1690e18",
+  "active": "40ae79251a698e41",
   "lastOpenFiles": [
-    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Maths/notes/3 .  Limits.md",
+    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
     "DataScience/Maths/index/index.md",
     "DataScience/Machine_Learning/index/index.md",
