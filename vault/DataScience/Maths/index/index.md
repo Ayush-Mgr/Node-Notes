@@ -36,6 +36,7 @@
 - [[2. straight line and parabola]]
 
 ## Calculus & Analysis
+[[LIMITS AND DERIVATIVES BOOK]]
 - [[0. calculus Vs precalculus]]
 - [[1.Calculus]]
 - [[2.  Function,Tangent, Secant, Chord, Diameter and Radius]]
