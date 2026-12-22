@@ -41,16 +41,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/index/index.md",
+                "file": "DataScience/Maths/notes/3 .  Limits.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "3 .  Limits"
+            }
+          },
+          {
+            "id": "40ae79251a698e41",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LIMITS AND DERIVATIVES BOOK"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -269,13 +283,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "762e6464d1690e18",
+  "active": "40ae79251a698e41",
   "lastOpenFiles": [
-    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Maths/notes/3 .  Limits.md",
+    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
+    "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
+    "DataScience/Maths/index/index.md",
     "DataScience/Machine_Learning/index/index.md",
     "calculus.pdf",
-    "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
     "DataScience/Maths/notes/1.Calculus.md",
     "Differentiation.md",
     "DataScience/Maths/notes/Derivatives.md",
@@ -283,7 +298,6 @@
     "Unknown.jpeg",
     "Untitled.md",
     "Data warehouse and mining.md",
-    "DataScience/Maths/index/index.md",
     "DataScience/Maths/notes/4.  Functions and Relations.md",
     "DataScience/Machine_Learning/index/licensed-image 2.jpeg",
     "DataScience/Stats/notes/theory of attributes.md",
