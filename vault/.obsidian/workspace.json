@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/3 .  Limits.md",
+                "file": "DataScience/Maths/notes/3.1 Limits problems.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3 .  Limits"
+              "title": "3.1 Limits problems"
             }
           },
           {
@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/Limits problems.md",
+                "file": "Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Limits problems"
+              "title": "Untitled"
             }
           },
           {
@@ -69,16 +69,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
+                "file": "DataScience/Maths/notes/3 .2 Limits and curves..md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LIMITS AND DERIVATIVES BOOK"
+              "title": "3 .2 Limits and curves."
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -297,16 +297,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "40ae79251a698e41",
+  "active": "762e6464d1690e18",
   "lastOpenFiles": [
-    "DataScience/Maths/notes/Limits problems.md",
-    "Data warehouse and mining.md",
-    "Untitled.md",
-    "DataScience/Maths/notes/Unknown.jpeg",
     "DataScience/Maths/notes/3 .  Limits.md",
-    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
+    "Untitled.md",
+    "Data warehouse and mining.md",
+    "DataScience/Maths/notes/3.1 Limits problems.md",
+    "DataScience/Maths/notes/3 .2 Limits and curves..md",
     "DataScience/Maths/index/index.md",
+    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
+    "DataScience/Maths/notes/Unknown.jpeg",
     "DataScience/Machine_Learning/index/index.md",
     "DataScience/Maths/notes/calculus.pdf",
     "DataScience/Maths/notes/1.Calculus.md",
