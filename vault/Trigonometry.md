@@ -1,7 +1,7 @@
+![Find Sin, Cos, Tan from Lengths of Triangle Sides — Expii](https://d20khd7ddkh5ls.cloudfront.net/webp/trig02.png.webp)
 ## 1. What Are $\sin$, $\cos$, and $\tan$?
 
 Imagine a **right-angled triangle** with an angle $x$ in one corner. The three sides have names:
-  
 
 - **Hypotenuse (H):** The longest slanted side.
     
