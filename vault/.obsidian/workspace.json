@@ -49,7 +49,10 @@
               "state": {
                 "file": "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "LIMITS AND DERIVATIVES BOOK"
@@ -72,7 +75,8 @@
               "title": "3.1 Limits problems and Theroms"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -291,7 +295,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ada89fcd47856490",
+  "active": "10300d6417008a7c",
   "lastOpenFiles": [
     "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
     "DataScience/Maths/notes/3 .  Limits Introduction.md",
