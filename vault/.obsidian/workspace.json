@@ -86,7 +86,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/3 .  Limits Introduction.md",
+                "file": "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -94,7 +94,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3 .  Limits Introduction"
+              "title": "3.1 Limits problems and Theroms"
             }
           }
         ],
@@ -319,8 +319,8 @@
   },
   "active": "28823b97f86d9ff1",
   "lastOpenFiles": [
-    "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
     "DataScience/Maths/notes/3 .  Limits Introduction.md",
+    "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
     "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
     "DataScience/Maths/notes/1.Calculus.md",
