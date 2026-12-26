@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/3.1 Limits problems.md",
+                "file": "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3.1 Limits problems"
+              "title": "3.1 Limits problems and Theroms"
             }
           },
           {
@@ -86,7 +86,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/3 .  Limits.md",
+                "file": "DataScience/Maths/notes/3 .  Limits Introduction.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -94,7 +94,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3 .  Limits"
+              "title": "3 .  Limits Introduction"
             }
           }
         ],
@@ -319,15 +319,15 @@
   },
   "active": "28823b97f86d9ff1",
   "lastOpenFiles": [
+    "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
+    "DataScience/Maths/notes/3 .  Limits Introduction.md",
     "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
-    "DataScience/Maths/notes/3.1 Limits problems.md",
     "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
     "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Maths/notes/3 .2 Limits and curves..md",
     "DataScience/Maths/index/index.md",
     "DataScience/Maths/notes/Unknown.jpeg",
     "Untitled.md",
-    "DataScience/Maths/notes/3 .  Limits.md",
     "Data warehouse and mining.md",
     "DataScience/Machine_Learning/index/index.md",
     "DataScience/Maths/notes/calculus.pdf",
