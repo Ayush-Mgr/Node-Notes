@@ -71,14 +71,34 @@
               "state": {
                 "file": "DataScience/Maths/notes/3 .2 Limits and curves..md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "3 .2 Limits and curves."
             }
+          },
+          {
+            "id": "28823b97f86d9ff1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DataScience/Maths/notes/3 .  Limits.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "3 .  Limits"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -297,7 +317,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "40ae79251a698e41",
+  "active": "28823b97f86d9ff1",
   "lastOpenFiles": [
     "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Maths/notes/3.1 Limits problems.md",
