@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
+                "file": "Trigonometry.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3.1 Limits problems and Theroms"
+              "title": "Trigonometry"
             }
           },
           {
@@ -75,8 +75,7 @@
               "title": "3.1 Limits problems and Theroms"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -295,9 +294,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "10300d6417008a7c",
+  "active": "ada89fcd47856490",
   "lastOpenFiles": [
     "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
+    "Trigonometry.md",
     "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Maths/notes/3 .  Limits Introduction.md",
     "DataScience/Maths/index/index.md",
