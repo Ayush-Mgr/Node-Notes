@@ -50,4 +50,4 @@ For almost all of Exercise 12.1, $x$ approaches **$0$**. Here are the exact o
 
 - At $x = 0$: **$\sin(0) = 0$** (which is why $\frac{\sin x}{x}$ gives the $\frac{0}{0}$ trap!).
     
-- At $x = 0$: **$\cos(0) = 1$** (which is **NOT** zero—so $\cos x$ is usually your best friend and works with direct substitution!).
+- At $x = 0$: **$\cos(0) = 1$** (which is **NOT** zero so $\cos x$ is usually your best friend and works with direct substitution!).
