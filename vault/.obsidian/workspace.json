@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "limits",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -296,20 +296,20 @@
   },
   "active": "ada89fcd47856490",
   "lastOpenFiles": [
-    "trig02.png.webp",
     "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
-    "Trigonometry.md",
-    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Maths/notes/3 .  Limits Introduction.md",
-    "DataScience/Maths/index/index.md",
     "DataScience/Maths/notes/1.Calculus.md",
-    "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
     "DataScience/Maths/notes/3 .2 Limits and curves..md",
+    "DataScience/Maths/notes/calculus.pdf",
+    "Trigonometry.md",
+    "trig02.png.webp",
+    "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
+    "DataScience/Maths/index/index.md",
+    "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
     "DataScience/Maths/notes/Unknown.jpeg",
     "Untitled.md",
     "Data warehouse and mining.md",
     "DataScience/Machine_Learning/index/index.md",
-    "DataScience/Maths/notes/calculus.pdf",
     "DataScience/Maths/notes/Differentiation.md",
     "DataScience/Maths/notes/Derivatives.md",
     "DataScience/Maths/notes/chain_rule_derivative_plots.png",
@@ -341,7 +341,6 @@
     "DataScience/Stats/notes/venv/lib/python3.13/site-packages/mpl_toolkits/mplot3d/tests/__pycache__/test_art3d.cpython-313.pyc",
     "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/sample_data/logo2.png",
     "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/sample_data/grace_hopper.jpg",
-    "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png",
-    "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/images/zoom_to_rect_large.png"
+    "DataScience/Stats/notes/venv/lib/python3.13/site-packages/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png"
   ]
 }
