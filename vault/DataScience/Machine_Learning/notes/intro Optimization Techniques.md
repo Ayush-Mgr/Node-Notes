@@ -6,7 +6,7 @@ in maths and stats  optimization means to :
 - maximize: to find the maximum value ( best way to get the highest profit, maximum efficiency), maximum $f(x)$
 - minimize: to find the minimum value (best way to get the cheapest costs, losses ),
 
-**loss** in machine learning term is the measure of erros (how wrong the predictions are),minimum $-f(x)$
+**loss** in machine learning term is the measure of errors (how wrong the predictions are),minimum $-f(x)$
 
 optimization techniques used by Engineering 
 

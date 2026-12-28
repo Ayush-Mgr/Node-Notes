@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Trigonometry.md",
+                "file": "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,58 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Trigonometry"
-            }
-          },
-          {
-            "id": "762e6464d1690e18",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "3.1 Limits problems and Theroms"
-            }
-          },
-          {
-            "id": "10300d6417008a7c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "LIMITS AND DERIVATIVES BOOK"
-            }
-          },
-          {
-            "id": "28823b97f86d9ff1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "3.1 Limits problems and Theroms"
+              "title": "intro Optimization Techniques"
             }
           }
         ]
@@ -296,12 +245,13 @@
   },
   "active": "ada89fcd47856490",
   "lastOpenFiles": [
+    "DataScience/Machine_Learning/index/index.md",
+    "Trigonometry.md",
     "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
     "DataScience/Maths/notes/3 .  Limits Introduction.md",
     "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Maths/notes/3 .2 Limits and curves..md",
     "DataScience/Maths/notes/calculus.pdf",
-    "Trigonometry.md",
     "trig02.png.webp",
     "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Maths/index/index.md",
@@ -309,7 +259,6 @@
     "DataScience/Maths/notes/Unknown.jpeg",
     "Untitled.md",
     "Data warehouse and mining.md",
-    "DataScience/Machine_Learning/index/index.md",
     "DataScience/Maths/notes/Differentiation.md",
     "DataScience/Maths/notes/Derivatives.md",
     "DataScience/Maths/notes/chain_rule_derivative_plots.png",
