@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
+                "file": "DataScience/Maths/notes/Differentiation.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "intro Optimization Techniques"
+              "title": "Differentiation"
             }
           }
         ]
@@ -245,22 +245,22 @@
   },
   "active": "ada89fcd47856490",
   "lastOpenFiles": [
-    "DataScience/Machine_Learning/index/index.md",
-    "Trigonometry.md",
+    "DataScience/Maths/notes/Derivatives.md",
+    "DataScience/Maths/notes/1.Calculus.md",
     "DataScience/Maths/notes/3.1 Limits problems and Theroms.md",
     "DataScience/Maths/notes/3 .  Limits Introduction.md",
-    "DataScience/Maths/notes/1.Calculus.md",
+    "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
+    "DataScience/Machine_Learning/index/index.md",
+    "Trigonometry.md",
     "DataScience/Maths/notes/3 .2 Limits and curves..md",
     "DataScience/Maths/notes/calculus.pdf",
     "trig02.png.webp",
     "DataScience/Maths/notes/LIMITS AND DERIVATIVES BOOK.md",
     "DataScience/Maths/index/index.md",
-    "DataScience/Machine_Learning/notes/intro Optimization Techniques.md",
     "DataScience/Maths/notes/Unknown.jpeg",
     "Untitled.md",
     "Data warehouse and mining.md",
     "DataScience/Maths/notes/Differentiation.md",
-    "DataScience/Maths/notes/Derivatives.md",
     "DataScience/Maths/notes/chain_rule_derivative_plots.png",
     "DataScience/Maths/notes/4.  Functions and Relations.md",
     "DataScience/Machine_Learning/index/licensed-image 2.jpeg",

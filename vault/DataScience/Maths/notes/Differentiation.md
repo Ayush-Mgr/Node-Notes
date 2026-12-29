@@ -15,3 +15,9 @@ $$\frac{dy}{dx} = \frac{dy}{dt} \cdot \frac{dt}{dx}$$
 example of differentiation:
 
 ![[Unknown.jpeg|418]]
+
+---
+##  maxima and minima 
+### use of derivatives 
+if function has local maxima and minima 
+derivatives could help use find its location 
