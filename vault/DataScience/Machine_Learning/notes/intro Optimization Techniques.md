@@ -1,4 +1,4 @@
-# Intro to Optimization Techniques
+  # Intro to Optimization Techniques
 
 Optimization : it is the process of finding the best alternative solution to a problem or work under given circumstances.
 
