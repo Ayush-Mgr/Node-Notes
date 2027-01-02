@@ -68,5 +68,3 @@ Solving f'(x) = 0 gives candidate points. Evaluating f''(x) at those points dete
 2. **Step 2:** Plug those x-values into f''(x) to classify each point as a Maximum (f'' < 0), Minimum (f'' > 0), or Inflection Point (f'' = 0).
 3. **Step 3:** Plug confirmed x-values into the original function f(x) to calculate the actual height (value).
 
----
-Tags: #math #Calculus_and_Analysis #optimization #maxima_minima
