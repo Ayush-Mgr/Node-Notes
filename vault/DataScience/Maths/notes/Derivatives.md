@@ -16,7 +16,10 @@ For a simple function$f(x)=x^2$ :
 
 * If $\frac{dy}{dx}$ is **positive** (e.g., $+8.64$), the tangent is tilted uphill ↗️.
 * If $\frac{dy}{dx}$ is **negative** (e.g., $-0.36$), the tangent is tilted downhill ↘️.
-* If $\frac{dy}{dx}$ is **zero** ($0$), the tangent is completely flat -->.\
+* If $\frac{dy}{dx}$ is **zero** ($0$), the tangent is completely flat -->.
+
+- **Setting dy/dx = 0:** Finds input values x where the slope of the curve is zero (horizontal tangent line).
+* **Setting dy/dx = 1:** Finds input values x where the slope of the tangent line equals 1.
 
 
 

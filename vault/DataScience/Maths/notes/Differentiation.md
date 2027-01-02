@@ -17,7 +17,7 @@ example of differentiation:
 ![[Unknown.jpeg|418]]
 
 ---
-##  maxima and minima 
+# maxima and minima 
 ### use of derivatives 
 if function has local maxima and minima 
 derivatives could help use find its location 
@@ -42,7 +42,7 @@ Setting f'(x) = 0 finds flat points on a curve. Evaluating those points in f''(x
 * **Local Minima:** Relative valleys (multiple low points across a graph).
 * **Global Maximum:** The absolute highest point among all local maxima.
 * **Global Minimum:** The absolute lowest point among all local minima.
-
+![[Pasted image 20270102153650.png]]
 ---
 
 ## 3. Finding Flat Spots (dy/dx = 0)
