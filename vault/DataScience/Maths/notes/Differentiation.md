@@ -52,6 +52,7 @@ Setting f'(x) = 0 finds flat points on a curve. Evaluating those points in f''(x
 
 ## 4. Why We Need the Second Derivative f''(x)
 The first derivative $f'(x) = 0$ identifies where the curve is flat (candidate points). However, $f'(x)$ alone cannot tell whether a flat point is a peak or a dip. We need $f''(x)$ to verify the actual shape of the point.
+![[Pasted image 20270102154630.png|364]]
 
 ---
 
