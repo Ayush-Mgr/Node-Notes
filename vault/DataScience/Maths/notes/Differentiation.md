@@ -44,27 +44,77 @@ Setting f'(x) = 0 finds flat points on a curve. Evaluating those points in f''(x
 * **Global Minimum:** The absolute lowest point among all local minima.
 ![[Pasted image 20270102153650.png]]
 ---
-
-## 3. Finding Flat Spots (dy/dx = 0)
-
-* **Setting dy/dx = 0:** Finds input values x where the slope of the curve is zero (horizontal tangent line).
-* **Setting dy/dx = 1:** Finds input values x where the slope of the tangent line equals 1.
+## 3. Finding Specific Slope Values (dy/dx = C)
+* **Setting dy/dx = 0:** Gives the x-values where the slope is 0 (flat, horizontal tangent line).
+* **Setting dy/dx = 1:** Gives the x-values where the slope equals 1 (and so on for any target steepness).
 
 ---
 
-## 4. The Second Derivative Test (f''(x))
-
-Solving f'(x) = 0 gives candidate points. Evaluating f''(x) at those points determines the curvature:
-
-* **If f''(x) < 0 (Negative):** The rate of change of slope is negative. The slope decreases as it passes through zero (transitioning from positive to negative). This indicates a **Local Maximum**.
-* **If f''(x) > 0 (Positive):** The rate of change of slope is positive. The slope increases as it passes through zero (transitioning from negative to positive). This indicates a **Local Minimum**.
-* **If f''(x) = 0 (Zero):** The slope is flat without bending into a peak or a dip. This indicates an **Inflection Point / Flat Ledge**.
+## 4. Why We Need the Second Derivative f''(x)
+The first derivative $f'(x) = 0$ identifies where the curve is flat (candidate points). However, $f'(x)$ alone cannot tell whether a flat point is a peak or a dip. We need $f''(x)$ to verify the actual shape of the point.
 
 ---
 
-## 5. Summary: 3-Step Verification Process
+## 5. Intuition Behind the Second Derivative Test
 
-1. **Step 1:** Solve dy/dx = 0 for x to find all candidate flat points.
-2. **Step 2:** Plug those x-values into f''(x) to classify each point as a Maximum (f'' < 0), Minimum (f'' > 0), or Inflection Point (f'' = 0).
-3. **Step 3:** Plug confirmed x-values into the original function f(x) to calculate the actual height (value).
+### A. Maxima (f''(x) is Negative / -)
+* Before the peak, the tangent slope is positive (+).
+* At the peak, the slope flattens to zero (0).
+* Past the peak, the slope becomes negative (-).
+* Because the slope decreases as it passes through the peak (going from positive to zero to negative), the **rate of change of slope** is **negative (-)**.
+* Therefore: If $f''(x) < 0$, the point is a **Maxima**.
 
+### B. Minima (f''(x) is Positive / +)
+* Before the dip, the tangent slope is negative (-).
+* At the dip, the slope flattens to zero (0).
+* Past the dip, the slope becomes positive (+).
+* Because the negative slope increases up to zero and then turns positive, the **rate of change of slope** is **positive (+)**.
+* Therefore: If $f''(x) > 0$, the point is a **Minima**.
+
+### C. Flat Ledge / Inflection Point (f''(x) = 0)
+* If $f''(x) = 0$, the point is neither a peak nor a dip; it is a flat stair-step / flat line.
+
+---
+
+## 6. Worked Example 1 (Quadratic - Single Minima)
+
+**Given Function:**
+$$y = 4x^2 + 2x + 1$$
+
+1. **First Derivative (Find Flat Spot):**
+   $$\frac{dy}{dx} = 8x + 2$$
+   Set $\frac{dy}{dx} = 0$:
+   $$8x + 2 = 0 \implies 2(4x + 1) = 0 \implies x = -\frac{1}{4}$$
+
+2. **Second Derivative Test (Verify Shape):**
+   $$\frac{d^2y}{dx^2} = 8$$
+   Since $8 > 0$ (positive), this confirms there is a **single minima**.
+
+3. **Find Height (Plug x back into original function):**
+   $$f\left(-\frac{1}{4}\right) = 4\left(-\frac{1}{4}\right)^2 + 2\left(-\frac{1}{4}\right) + 1$$
+   $$= 4\left(\frac{1}{16}\right) - \frac{2}{4} + 1 = \frac{1}{4} - \frac{2}{4} + \frac{4}{4} = \frac{3}{4}$$
+
+* **Point of Minima:** $\left(-\frac{1}{4}, \frac{3}{4}\right)$
+
+---
+
+## 7. Worked Example 2 (Cubic - Multiple Local Extrema)
+
+**Given Function:**
+$$f(x) = x^3 - 3x^2 - 9x + 5$$
+
+1. **First Derivative (Find Flat Spots):**
+   $$f'(x) = 3x^2 - 6x - 9 = 0$$
+   $$3(x^2 - 2x - 3) = 0 \implies (x + 1)(x - 3) = 0$$
+   Candidate points: $x = -1$ and $x = 3$.
+
+2. **Second Derivative Test:**
+   $$f''(x) = 6x - 6$$
+   * At $x = 3$: $f''(3) = 6(3) - 6 = 12 > 0$ $\longrightarrow$ **Local Minimum**
+   * At $x = -1$: $f''(-1) = 6(-1) - 6 = -12 < 0$ $\longrightarrow$ **Local Maximum**
+
+3. **Calculate Heights in f(x):**
+   * $f(-1) = (-1)^3 - 3(-1)^2 - 9(-1) + 5 = 10$ $\longrightarrow$ **Local Max at (-1, 10)**
+   * $f(3) = (3)^3 - 3(3)^2 - 9(3) + 5 = -22$ $\longrightarrow$ **Local Min at (3, -22)**
+
+---
